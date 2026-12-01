@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-26T10:56:41Z",
+  "fetched_at": "2026-12-01T07:29:03Z",
   "date": "2026-11-26",
   "total": 105,
   "papers": [
@@ -1224,7 +1224,8 @@
       "arxiv_url": "https://arxiv.org/abs/2611.34144",
       "pdf_url": "https://arxiv.org/pdf/2611.34144",
       "local_match": null,
-      "local_authors": {}
+      "local_authors": {},
+      "discussed_at": "2026-11-30"
     },
     {
       "id": "2611.34127",
