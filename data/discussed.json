@@ -1,6 +1,35 @@
 {
-  "generated_at": "2026-12-01T07:28:45Z",
+  "generated_at": "2026-12-14T06:53:58Z",
   "papers": [
+    {
+      "paper_id": "2612.04513",
+      "title": "Unveiling the Extreme Radio Variability of Neutron Star X-ray Binary Hercules X-1",
+      "arxiv_url": "https://arxiv.org/abs/2612.04513",
+      "authors": [
+        "Teresa Panurach",
+        "Chin-Ping Hu",
+        "Walter W. Golay",
+        "Kristen C. Dage",
+        "Richard M. Plotkin",
+        "Alexandra J. Tetarenko",
+        "Evangelia Tremou",
+        "Isabella Molina",
+        "Malu Sudha"
+      ],
+      "discussed_at": "2026-12-14",
+      "issue_number": 90
+    },
+    {
+      "paper_id": "2612.09506",
+      "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
+      "arxiv_url": "https://arxiv.org/abs/2612.09506",
+      "authors": [
+        "Akash Gupta",
+        "Jie Deng"
+      ],
+      "discussed_at": "2026-12-14",
+      "issue_number": 89
+    },
     {
       "paper_id": "2611.36956",
       "title": "Different origins for the line-emitting and photospheric components in Tidal Disruption Events: A case for ASASSN-14ae",
