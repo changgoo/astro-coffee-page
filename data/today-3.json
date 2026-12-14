@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T13:16:34Z",
+  "fetched_at": "2026-12-14T06:54:12Z",
   "date": "2026-12-08",
   "total": 159,
   "papers": [
@@ -2056,7 +2056,8 @@
       "local_match": "strong",
       "local_authors": {
         "Akash Gupta": "strong"
-      }
+      },
+      "discussed_at": "2026-12-14"
     },
     {
       "id": "2612.09470",
