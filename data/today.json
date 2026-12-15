@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-14T14:47:40Z",
+  "fetched_at": "2026-12-15T02:01:50Z",
   "date": "2026-12-14",
-  "total": 101,
+  "total": 102,
   "papers": [
     {
       "id": "2612.19019",
@@ -3018,6 +3018,25 @@
       "submitted": "2026-12-10",
       "arxiv_url": "https://arxiv.org/abs/2612.17517",
       "pdf_url": "https://arxiv.org/pdf/2612.17517",
+      "local_match": null,
+      "local_authors": {}
+    },
+    {
+      "id": "2612.17482",
+      "title": "Relativistic Perturbations in Interacting Mass-to-Horizon Entropic Cosmology",
+      "authors": [
+        "Tomasz Denkiewicz",
+        "Shafqat Ali"
+      ],
+      "abstract": "We construct a closed relativistic scalar perturbation theory for interacting Mass-to-Horizon Entropic Cosmology (MHEC). The effective entropic contribution is an interacting vacuum whose homogeneous relation \\(\\rho_e\\propto H^{3-n}\\) is promoted to the local relation \\(\\rho_e\\propto(\\Theta_{\\mathsf M}/3)^{3-n}\\), where \\(\\Theta_{\\mathsf M}\\) is the expansion of the material energy frame. This law fixes the vacuum current, while the associated energy and momentum transfer is divided between pressureless matter and radiation proportionally to their local enthalpy densities. The vacuum perturbation is determined algebraically, giving a closed system of five evolution equations. We verify the background and perturbation constraints and confirm agreement with an independent \\(\\Lambda\\)CDM solver at the exact \\(n=3\\) endpoint. The tested sequence near this endpoint is consistent with a leading linear response in \\(3-n\\). Away from the endpoint, the response is strongly scale dependent. For the \\(n=2.8\\) benchmark, the larger sampled wavenumbers exhibit a turnover followed by declining positive comoving matter contrasts, while the longest sampled mode continues to grow. Thus the specified covariant completion predicts a change in the late time growth dynamics whose magnitude depends on both the interaction parameter and the wavenumber.",
+      "primary_category": "gr-qc",
+      "categories": [
+        "gr-qc",
+        "astro-ph.CO"
+      ],
+      "submitted": "2026-12-14",
+      "arxiv_url": "https://arxiv.org/abs/2612.17482",
+      "pdf_url": "https://arxiv.org/pdf/2612.17482",
       "local_match": null,
       "local_authors": {}
     }
