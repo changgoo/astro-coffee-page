@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T08:29:31Z",
+  "fetched_at": "2026-12-17T20:54:29Z",
   "date": "2026-12-17",
   "total": 130,
   "papers": [
@@ -2449,7 +2449,8 @@
       "local_authors": {
         "Zachary L. Andalman": "strong",
         "Eliot Quataert": "strong"
-      }
+      },
+      "discussed_at": "2026-12-17"
     },
     {
       "id": "2612.25642",
@@ -3411,7 +3412,8 @@
       "local_match": "strong",
       "local_authors": {
         "Nick Loudas": "strong"
-      }
+      },
+      "discussed_at": "2026-12-17"
     },
     {
       "id": "2612.25325",
