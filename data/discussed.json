@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-14T06:53:58Z",
+  "generated_at": "2026-12-17T20:54:14Z",
   "papers": [
+    {
+      "paper_id": "2612.25652",
+      "title": "Circularization by Limit Cycle and Stream Destruction in Tidal Disruption Events",
+      "arxiv_url": "https://arxiv.org/abs/2612.25652",
+      "authors": [
+        "Zachary L. Andalman",
+        "Eliot Quataert"
+      ],
+      "discussed_at": "2026-12-17",
+      "issue_number": 92
+    },
+    {
+      "paper_id": "2612.25326",
+      "title": "Do intervening clusters significantly enhance the millilensing probability for distant compact radio sources?",
+      "arxiv_url": "https://arxiv.org/abs/2612.25326",
+      "authors": [
+        "Chrysostomos Sidiropoulos",
+        "Nick Loudas",
+        "Vasiliki Pavlidou",
+        "Carolina Casadio",
+        "Dmitry Blinov"
+      ],
+      "discussed_at": "2026-12-17",
+      "issue_number": 91
+    },
     {
       "paper_id": "2612.04513",
       "title": "Unveiling the Extreme Radio Variability of Neutron Star X-ray Binary Hercules X-1",
