@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-17T20:54:14Z",
+  "generated_at": "2026-12-18T20:55:01Z",
   "papers": [
+    {
+      "paper_id": "2612.27457",
+      "title": "Spectra and Polarimetry of Accretion Disks with Geometrically Thick Envelopes: Postprocessing Near-Eddington AthenaK Accretion Simulations",
+      "arxiv_url": "https://arxiv.org/abs/2612.27457",
+      "authors": [
+        "Chris Nagele",
+        "Julian H. Krolik",
+        "Lizhong Zhang",
+        "Brooks E. Kinch",
+        "Jeremy D. Schnittman"
+      ],
+      "discussed_at": "2026-12-18",
+      "issue_number": 95
+    },
+    {
+      "paper_id": "2612.25577",
+      "title": "Supernova and AGN Feedback in Gas-Rich Galaxy Mergers at Cosmic Noon",
+      "arxiv_url": "https://arxiv.org/abs/2612.25577",
+      "authors": [
+        "William Groger",
+        "Romain Teyssier"
+      ],
+      "discussed_at": "2026-12-18",
+      "issue_number": 94
+    },
+    {
+      "paper_id": "2612.29432",
+      "title": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
+      "arxiv_url": "https://arxiv.org/abs/2612.29432",
+      "authors": [
+        "Helena Treiber",
+        "Jenny E. Greene",
+        "David J. Setton",
+        "Raphael E. Hviding",
+        "Anna de Graaff",
+        "Gabriel Brammer",
+        "Tim B. Miller",
+        "Rachel Bezanson",
+        "Nikko J. Cleri",
+        "Andy D. Goulding",
+        "Michaela Hirschmann",
+        "Ivo Labbe",
+        "Joel Leja",
+        "Yilun Ma",
+        "Jorryt Matthee",
+        "Ian McConachie",
+        "Rohan P. Naidu",
+        "Pascal A. Oesch",
+        "Rana Osman",
+        "Yunchong Zhang"
+      ],
+      "discussed_at": "2026-12-18",
+      "issue_number": 93
+    },
     {
       "paper_id": "2612.25652",
       "title": "Circularization by Limit Cycle and Stream Destruction in Tidal Disruption Events",
