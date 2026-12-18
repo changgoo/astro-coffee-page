@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T08:20:11Z",
+  "fetched_at": "2026-12-18T20:55:38Z",
   "date": "2026-12-18",
   "total": 137,
   "papers": [
@@ -124,7 +124,8 @@
         "Andy D. Goulding": "strong",
         "Yilun Ma": "strong",
         "Rana Osman": "strong"
-      }
+      },
+      "discussed_at": "2026-12-18"
     },
     {
       "id": "2612.29414",
@@ -2620,7 +2621,8 @@
       "arxiv_url": "https://arxiv.org/abs/2612.27457",
       "pdf_url": "https://arxiv.org/pdf/2612.27457",
       "local_match": null,
-      "local_authors": {}
+      "local_authors": {},
+      "discussed_at": "2026-12-18"
     },
     {
       "id": "2612.27434",

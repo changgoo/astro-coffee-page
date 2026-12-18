@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T20:54:29Z",
+  "fetched_at": "2026-12-18T20:55:38Z",
   "date": "2026-12-17",
   "total": 130,
   "papers": [
@@ -2568,7 +2568,8 @@
       "local_authors": {
         "William Groger": "strong",
         "Romain Teyssier": "strong"
-      }
+      },
+      "discussed_at": "2026-12-18"
     },
     {
       "id": "2612.25576",
