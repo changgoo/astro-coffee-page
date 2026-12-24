@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-24T08:54:22Z",
+  "fetched_at": "2026-12-24T20:00:14Z",
   "date": "2026-12-24",
-  "total": 83,
+  "total": 86,
   "papers": [
     {
       "id": "2612.39760",
@@ -2013,6 +2013,62 @@
       "submitted": "2026-12-22",
       "arxiv_url": "https://arxiv.org/abs/2612.36068",
       "pdf_url": "https://arxiv.org/pdf/2612.36068",
+      "local_match": null,
+      "local_authors": {}
+    },
+    {
+      "id": "2612.37963",
+      "title": "Revisiting the Ephemeris of WASP-52b Using an Extended Transit Timing Baseline",
+      "authors": [
+        "Kunwoo Yoon"
+      ],
+      "abstract": "WASP-52b is a well-studied hot Jupiter for which orbital decay has been proposed based on transit timing observations. This study reexamines published orbital ephemerides by extending the transit timing baseline through 2025. Four new transit light curves were obtained using the MicroObservatory network, and the mid-transit times were determined using nested sampling. These new observations were combined with archived mid-transit times from the Exoplanet Transit Database to evaluate the previously published quadratic and linear ephemerides. Applying the published quadratic ephemeris to the extended dataset produced larger O--C residuals than the published linear ephemeris (mean absolute error (MAE) = 0.00450 days versus MAE = 0.00199 days) with high $\\chi^2_{\\mathrm{red}}$ values ($\\approx170$ for quadratic, $\\approx30$ for linear), indicating neither model adequately describes the extended dataset. New linear and quadratic ephemerides were therefore fit using ordinary unweighted least-squares, inverse-uncertainty weighting, and Huber loss regression, with parameter uncertainties estimated via 50,000 bootstrap resamplings. While the refitted models fit substantially better, all maintain an inflated $\\chi^2_\\mathrm{red}\\approx16.5$, and the significance of the quadratic coefficient and model preference was sensitive to the uncertainty handling method used, ranging from a relatively small Bayesian Information Criterion (BIC) difference $(\\Delta \\mathrm{BIC}\\approx2.7)$ from unweighted least-squares, to $(\\Delta \\mathrm{BIC}\\approx-53)$ from inverse-uncertainty weighting. This sensitivity is consistent with a known limitation in the ETD, in which uncertainties are underestimated. In this extended analysis, the strength of the decay signal heavily depends on how these uncertainties are handled, indicating that current evidence for orbital decay in this system is not yet conclusive.",
+      "primary_category": "astro-ph.EP",
+      "categories": [
+        "astro-ph.EP"
+      ],
+      "submitted": "2026-12-24",
+      "arxiv_url": "https://arxiv.org/abs/2612.37963",
+      "pdf_url": "https://arxiv.org/pdf/2612.37963",
+      "local_match": null,
+      "local_authors": {}
+    },
+    {
+      "id": "2612.37966",
+      "title": "Sizes, shapes and spin axes of asteroids from the image-profile angular sizes in Gaia Data Release 4",
+      "authors": [
+        "Sehaj Hitesh Chawla"
+      ],
+      "abstract": "For every transit of a solar-system object across the focal plane of Gaia, Gaia DR4 gives the radius of a Lommel-Seeliger sphere fitted to the along-scan image profile. The DR4 documentation compares the median values with the known sizes of planetary satellites and asteroids. We extend that comparison and use the individual transits to fit shapes and spin axes. Converted to kilometers with the observer distance implied by the reduced magnitudes, the median radii of the four large Uranian satellites agree with the Voyager values to within about 2%. For asteroids, the median sizes are unbiased down to an apparent radius of about 0.25 along-scan pixel (15 mas) when every transit is used. Their ratio to thermal-infrared diameters varies with albedo and apparent brightness: dark asteroids come out 3-10% smaller, and bright ones 16-24% larger at 0.20-0.30 pixel but only 3-6% larger above 0.4 pixel. We fitted a rotating triaxial ellipsoid with a free spin axis and a fixed period to the widths of 1,301 asteroids. For the 42 asteroids imaged with VLT/SPHERE, the volume-equivalent diameters have a median ratio of 0.998 to the SPHERE values with an rms scatter of 4.4%, and the axis ratios c/a correlate with the SPHERE ones with r = 0.90. Simulations of spheres with each object's sampling and noise show that 117 objects are significantly non-spherical. For the 91 of these that are well resolved and have usable sizes, the spin axes lie a median of 9 degrees from published poles. After a scan of the rotation period, the widths alone determine the sense of rotation for only 31 of them. We provide the catalog with flags for usable sizes and shapes.",
+      "primary_category": "astro-ph.EP",
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "submitted": "2026-12-24",
+      "arxiv_url": "https://arxiv.org/abs/2612.37966",
+      "pdf_url": "https://arxiv.org/pdf/2612.37966",
+      "local_match": null,
+      "local_authors": {}
+    },
+    {
+      "id": "2612.37964",
+      "title": "Low-Energy Trajectory Generation in the Circular Restricted Three Body Problem via Minimal Geodesics of a Randers Metric",
+      "authors": [
+        "Eden M. Zafran",
+        "Samuel G. Gessow",
+        "Brett T. Lopez"
+      ],
+      "abstract": "The construction of minimum $\\Delta V$ trajectories in the Circular Restricted Three Body Problem (CR3BP) is a classical problem with modern significance as we aim to return to the Moon and increase the cadence and efficiency of space missions. In this work, we develop a geometric framework to identify lowest energy trajectories in the CR3BP by minimizing geodesics of a Randers metric that encodes the dynamics of the CR3BP. This framework is suitable for trajectory planning within the Solar System as many systems of interest can be modeled by the CR3BP. This framework can be used as a preliminary solver to obtain lowest-energy paths through three body systems considering only the gravitational effects from the primary bodies that can be further refined by higher-fidelity models incorporating tertiary bodies and other secondary effects. We demonstrate the efficacy of this framework by comparing trajectories found as minimal geodesics to portions of well-known periodic low-energy orbits in the CR3BP and the free-return trajectory of Artemis II. Periodic orbits were chosen as one of the benchmarks for our geodesic solver as they exhibit motion about well-known equilibrium points in the CR3BP without the addition or removal of energy, exhibiting movement along a single energy manifold.",
+      "primary_category": "math.DS",
+      "categories": [
+        "math.DS",
+        "astro-ph.EP",
+        "eess.SY"
+      ],
+      "submitted": "2026-12-24",
+      "arxiv_url": "https://arxiv.org/abs/2612.37964",
+      "pdf_url": "https://arxiv.org/pdf/2612.37964",
       "local_match": null,
       "local_authors": {}
     }
